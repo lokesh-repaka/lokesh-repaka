@@ -15,7 +15,7 @@
 - 📊 Also enjoy applying ML to real-world prediction problems (visa approvals, electricity billing, etc.)
 - 🌱 Currently sharpening my skills in **Generative AI, Prompt Engineering, and Cloud ML deployment**
 - 💬 Ask me about **RAG, LLMs, AWS Bedrock, or Python-based ML pipelines**
-- 📫 Reach me at: *add your email here*
+- 📫 Reach me at: *lokeshrepaka4@gmail.com*
 
 ---
 
