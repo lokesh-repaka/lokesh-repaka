@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://lokesh-repaka.github.io/lokesh-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
+  <a href="https://lokesh-portfolio-two-gold.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/lokesh-repaka"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:lokeshrepaka4@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
@@ -75,7 +75,7 @@ I'm an **AI Engineer focused on building and deploying production-ready AI solut
 <p align="left">
   <a href="https://linkedin.com/in/lokesh-repaka" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:lokeshrepaka4@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://lokesh-repaka.github.io/lokesh-portfolio/"><img src="https://img.shields.io/badge/Portfolio-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+  <a href="https://lokesh-portfolio-two-gold.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
 </p>
 
 ---
