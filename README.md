@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://lokesh-portfolio-two-gold.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20Live%20Site-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio" /></a>
-  <a href="https://linkedin.com/in/lokesh-repaka"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/lokeshrepaka/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:lokeshrepaka4@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -28,6 +28,8 @@ I'm an **AI Engineer focused on building and deploying production-ready AI solut
 
 | Platform | Domain | Core Technologies | Live Production Demo |
 | :--- | :--- | :--- | :---: |
+| **[NEXORA](https://github.com/lokesh-repaka/nexora-enterprise-os)** | Autonomous Enterprise OS & Agentic DevOps | FastAPI, LangGraph (12 Nodes), Hybrid RAG (BM25 + pgvector), Next.js 15, Terraform, 4-Role RBAC & HITL | [Live Demo 🚀](https://nexora-enterprise-os-mu.vercel.app) |
+| **[NovaEnterprise](https://github.com/lokesh-repaka/NovaEnterprise)** | Enterprise Knowledge & Decision Intelligence | LangGraph (13 Nodes), GraphRAG (Neo4j), Qdrant Hybrid RRF, AST Text-to-SQL, Next.js 15 | [Live Demo 🚀](https://nova-enterprise-lokesh.vercel.app) |
 | **[AnomalyEngine](https://github.com/lokesh-repaka/anomaly-engine)** | Real-Time Financial Fraud & Risk Screening | FastAPI, Python 3.12, Scikit-Learn (Isolation Forest), React 18, Sub-15ms P99 | [Live Demo 🚀](https://anomaly-engine-two.vercel.app) |
 | **[RAG Studio & DocuMind AI](https://github.com/lokesh-repaka/RAG-Studio)** | 17-Stage Visual RAG Architecture & Optimization Swarm | Next.js 14, FastAPI, LangGraph (6 Agents), Qdrant, RAGAS, Terraform | [Live Demo 🚀](https://rag-studio-web-three.vercel.app/designer) |
 | **[ApexMotion](https://github.com/lokesh-repaka/apexmotion-supplier-risk-intelligence)** | Tier-1 EV Supply Chain Disruption Intelligence | LangGraph (5 Agents), Amazon Neptune (400k Nodes), AWS KMS ECDSA P-256 | [Live Demo 🚀](https://apexmotion-supplier-risk.vercel.app) |
@@ -73,7 +75,7 @@ I'm an **AI Engineer focused on building and deploying production-ready AI solut
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/lokesh-repaka" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/lokeshrepaka/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:lokeshrepaka4@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://lokesh-portfolio-two-gold.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D2B4?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
 </p>
